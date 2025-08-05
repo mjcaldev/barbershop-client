@@ -18,8 +18,8 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Florida Barbershop | Premium Barbershop Experience',
-  description: 'Experience premium haircuts, shaves, and grooming services at Florida Barbershop. Our expert barbers deliver exceptional style and service in a relaxed atmosphere.',
+  title: 'A Barbershop | Premium Barbershop Experience',
+  description: 'Experience premium haircuts, shaves, and grooming services at A Barbershop. Our expert barbers deliver exceptional style and service in a relaxed atmosphere.',
   keywords: 'barbershop, haircuts, men\'s grooming, shaves, beard trim, fade, pompadour, undercut',
 };
 

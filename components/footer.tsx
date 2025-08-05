@@ -39,7 +39,7 @@ const Footer = () => {
           <div>
             <Link href="#" className="flex items-center space-x-2 mb-6">
               <ScissorsIcon className="h-8 w-8 text-accent" />
-              <span className="font-serif text-xl font-bold">Florida Barbershop</span>
+              <span className="font-serif text-xl font-bold">A Barbershop</span>
             </Link>
             <p className="mb-6 text-gray-300">
               Providing premium haircuts and grooming services for the modern gentleman since 2010.
@@ -116,7 +116,7 @@ const Footer = () => {
 
         <div className="flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm mb-4 md:mb-0">
-            © {new Date().getFullYear()} Florida Barbershop. All rights reserved.
+            © {new Date().getFullYear()} A Barbershop. All rights reserved.
           </p>
           <div className="flex space-x-4 text-sm text-gray-400">
             <Link href="#" className="hover:text-white">Privacy Policy</Link>

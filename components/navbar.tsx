@@ -61,7 +61,7 @@ const Navbar = () => {
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
             <ScissorsIcon className="h-8 w-8 text-accent" />
-            <span className="font-serif text-xl md:text-2xl font-bold">Florida Barbershop</span>
+            <span className="font-serif text-xl md:text-2xl font-bold">A Barbershop</span>
           </Link>
 
           {/* Desktop Navigation */}
